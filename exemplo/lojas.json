@@ -1,0 +1,79 @@
+{
+  "shops": [
+    {
+      "avg_ticket": 15.4,
+      "checkout_wait_min": 4,
+      "conversion_pct": 34,
+      "fixed_costs": 13900,
+      "gross_margin_pct": 38,
+      "monthly_revenue": 48200,
+      "name": "Corner Bakery",
+      "repeat_pct": 46,
+      "return_pct": 1,
+      "staff": 6,
+      "stock_days": 18,
+      "stockout_pct": 2,
+      "visitors_month": 9200
+    },
+    {
+      "avg_ticket": 38.4,
+      "checkout_wait_min": 6,
+      "conversion_pct": 18,
+      "fixed_costs": 9800,
+      "gross_margin_pct": 29,
+      "monthly_revenue": 21400,
+      "name": "Atelier Flor",
+      "repeat_pct": 22,
+      "return_pct": 4,
+      "staff": 3,
+      "stock_days": 72,
+      "stockout_pct": 9,
+      "visitors_month": 3100
+    },
+    {
+      "avg_ticket": 13.3,
+      "checkout_wait_min": 11,
+      "conversion_pct": 46,
+      "fixed_costs": 24100,
+      "gross_margin_pct": 21,
+      "monthly_revenue": 96500,
+      "name": "Mercado Bairro",
+      "repeat_pct": 38,
+      "return_pct": 2,
+      "staff": 9,
+      "stock_days": 34,
+      "stockout_pct": 7,
+      "visitors_month": 15800
+    },
+    {
+      "avg_ticket": 31.3,
+      "checkout_wait_min": 3,
+      "conversion_pct": 12,
+      "fixed_costs": 7600,
+      "gross_margin_pct": 33,
+      "monthly_revenue": 15800,
+      "name": "Papelaria Central",
+      "repeat_pct": 15,
+      "return_pct": 6,
+      "staff": 2,
+      "stock_days": 96,
+      "stockout_pct": 12,
+      "visitors_month": 4200
+    },
+    {
+      "avg_ticket": 25.1,
+      "checkout_wait_min": 8,
+      "conversion_pct": 24,
+      "fixed_costs": 11200,
+      "gross_margin_pct": 26,
+      "monthly_revenue": 33700,
+      "name": "Loja do Porto",
+      "repeat_pct": 28,
+      "return_pct": 8,
+      "staff": 4,
+      "stock_days": 48,
+      "stockout_pct": 5,
+      "visitors_month": 5600
+    }
+  ]
+}
