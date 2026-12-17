@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 460" role="img" aria-label="Shop health score by shop">
+<rect width="880" height="460" fill="#1a0b0e"/><text x="40" y="46" font-family="monospace" font-size="24" font-weight="700" fill="#fff1ec">ARA 1296 — Shop health score (0-100)</text>
+<line x1="466.0" y1="70" x2="466.0" y2="410" stroke="#ff8a75" stroke-dasharray="5 5" opacity="0.55"/><text x="428.0" y="434" font-family="monospace" font-size="13" fill="#ffb199">strained 40</text>
+<line x1="547.0" y1="70" x2="547.0" y2="410" stroke="#ff8a75" stroke-dasharray="5 5" opacity="0.55"/><text x="509.0" y="434" font-family="monospace" font-size="13" fill="#ffb199">watch 55</text>
+<line x1="655.0" y1="70" x2="655.0" y2="410" stroke="#ff8a75" stroke-dasharray="5 5" opacity="0.55"/><text x="617.0" y="434" font-family="monospace" font-size="13" fill="#ffb199">healthy 75</text>
+<text x="40" y="108" font-family="monospace" font-size="16" fill="#ffd9cf">Papelaria Central</text><rect x="250" y="86" width="250.0" height="34" rx="9" fill="#ff6b57"/><text x="512.0" y="108" font-family="monospace" font-size="16" font-weight="700" fill="#ffffff">46.3 · stock</text>
+<text x="40" y="172" font-family="monospace" font-size="16" fill="#ffd9cf">Atelier Flor</text><rect x="250" y="150" width="288.9" height="34" rx="9" fill="#ff6b57"/><text x="550.9" y="172" font-family="monospace" font-size="16" font-weight="700" fill="#ffffff">53.5 · stock</text>
+<text x="40" y="236" font-family="monospace" font-size="16" fill="#ffd9cf">Loja do Porto</text><rect x="250" y="214" width="348.8" height="34" rx="9" fill="#ffb199"/><text x="610.8" y="236" font-family="monospace" font-size="16" font-weight="700" fill="#ffffff">64.6 · service</text>
+<text x="40" y="300" font-family="monospace" font-size="16" fill="#ffd9cf">Mercado Bairro</text><rect x="250" y="278" width="399.6" height="34" rx="9" fill="#ffb199"/><text x="661.6" y="300" font-family="monospace" font-size="16" font-weight="700" fill="#ffffff">74.0 · service</text>
+<text x="40" y="364" font-family="monospace" font-size="16" fill="#ffd9cf">Corner Bakery</text><rect x="250" y="342" width="509.8" height="34" rx="9" fill="#2dd4bf"/><text x="771.8" y="364" font-family="monospace" font-size="16" font-weight="700" fill="#ffffff">94.4 · costs</text>
+</svg>

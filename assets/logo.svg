@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-label="ARA 1296">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff8a75"/><stop offset="1" stop-color="#e11d48"/></linearGradient>
+<clipPath id="awn"><path d="M38 78 L58 40 H182 L202 78 a16 16 0 0 1 -32 0 a16 16 0 0 1 -32 0 a16 16 0 0 1 -32 0 a16 16 0 0 1 -32 0 a16 16 0 0 1 -36 0 Z"/></clipPath></defs>
+<rect x="8" y="8" width="224" height="224" rx="52" fill="#1a0b0e"/>
+<rect x="8" y="8" width="224" height="224" rx="52" fill="none" stroke="url(#g)" stroke-width="4"/>
+<g clip-path="url(#awn)">
+<rect x="30" y="34" width="180" height="60" fill="#ffe4da"/>
+<rect x="52" y="34" width="24" height="60" fill="#ff6b57"/>
+<rect x="100" y="34" width="24" height="60" fill="#ff6b57"/>
+<rect x="148" y="34" width="24" height="60" fill="#ff6b57"/>
+</g>
+<rect x="52" y="100" width="136" height="52" rx="10" fill="none" stroke="#ffb199" stroke-width="5"/>
+<rect x="66" y="126" width="22" height="18" rx="4" fill="#ff6b57"/>
+<rect x="98" y="116" width="22" height="28" rx="4" fill="#ffb199"/>
+<rect x="130" y="122" width="22" height="22" rx="4" fill="#e11d48"/>
+<rect x="42" y="158" width="156" height="14" rx="7" fill="url(#g)"/>
+<circle cx="84" cy="188" r="9" fill="#ffb199"/><circle cx="120" cy="188" r="9" fill="#ff6b57"/><circle cx="156" cy="188" r="9" fill="#e11d48"/>
+<text x="120" y="222" text-anchor="middle" font-family="monospace" font-size="26" font-weight="700" fill="#fff1ec">ARA 1296</text>
+</svg>
